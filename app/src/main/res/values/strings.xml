@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">multiple activities</string>
+    <string name="first_activity">First Activity</string>
+    <string name="go_to_second_activity">Go to Second Activity</string>
+    <string name="second_activity">Second Activity</string>
+    <string name="go_back_to_first_activity">Go Back to First Activity</string>
+</resources>
